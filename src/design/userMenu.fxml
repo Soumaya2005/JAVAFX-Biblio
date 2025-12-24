@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefWidth="900" prefHeight="600"
+            xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="application.UserMenuController"
+            stylesheets="@/application.css">
+
+    <VBox spacing="12"
+          AnchorPane.topAnchor="0.0"
+          AnchorPane.bottomAnchor="0.0"
+          AnchorPane.leftAnchor="0.0"
+          AnchorPane.rightAnchor="0.0"
+          style="-fx-background-color: rgba(252,246,232,0.96);">
+
+        <!-- Header -->
+        <HBox spacing="12" styleClass="wood-topbar">
+            <VBox spacing="2">
+                <Label text="Catalogue" styleClass="wood-h1"/>
+                <Label text="Choisissez un livre et cliquez sur Emprunter" styleClass="wood-h2"/>
+            </VBox>
+
+            <Region HBox.hgrow="ALWAYS"/>
+
+            <TextField fx:id="searchField"
+                       promptText="Recherche (titre, auteur, catégorie, année...)"
+                       prefWidth="360" prefHeight="38"
+                       styleClass="wood-search"/>
+
+            <Button text="🔎" prefWidth="44" prefHeight="38"
+                    styleClass="wood-search-btn"
+                    onAction="#onSearch"/>
+
+            <Button text="Déconnexion" prefWidth="120" prefHeight="38"
+                    styleClass="wood-menu-btn-danger"
+                    onAction="#logout"/>
+        </HBox>
+
+        <!-- List -->
+        <VBox spacing="8">
+            <padding>
+                <Insets top="0" right="14" bottom="14" left="14"/>
+            </padding>
+
+            <ListView fx:id="booksList" prefHeight="520"/>
+            <Label fx:id="messageLabel" text="" styleClass="wood-message"/>
+        </VBox>
+
+    </VBox>
+</AnchorPane>
+

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefWidth="700" prefHeight="500"
+            xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="application.DashboardController"
+            stylesheets="@/application.css">
+
+    <!-- TITLE -->
+    <Label text="Categories Management"
+           layoutX="20" layoutY="15"
+           styleClass="content-title"/>
+
+    <!-- TABLE -->
+    <TableView fx:id="tableCategories"
+               layoutX="20" layoutY="60"
+               prefWidth="660" prefHeight="300">
+        <columns>
+            <TableColumn fx:id="colId" text="ID" prefWidth="100"/>
+            <TableColumn fx:id="colName" text="Category Name" prefWidth="560"/>
+        </columns>
+    </TableView>
+
+    <!-- ACTION BUTTONS -->
+    <HBox spacing="15" layoutX="20" layoutY="380">
+        <Button text="➕ Add" styleClass="action-btn"/>
+        <Button text="✏ Edit" styleClass="action-btn"/>
+        <Button text="🗑 Delete" styleClass="action-btn"/>
+    </HBox>
+
+</AnchorPane>
+

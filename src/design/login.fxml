@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<StackPane prefWidth="860" prefHeight="480"
+           xmlns="http://javafx.com/javafx/21"
+           xmlns:fx="http://javafx.com/fxml/1"
+           fx:controller="application.Controller"
+           stylesheets="@/application.css">
+
+    <!-- Background image -->
+    <ImageView fitWidth="860" fitHeight="480" preserveRatio="false">
+        <image>
+            <Image url="@/images/biblio.jpg"/>
+        </image>
+    </ImageView>
+
+    <!-- Warm overlay (wood mood) -->
+    <StackPane prefWidth="860" prefHeight="480" styleClass="wood-overlay"/>
+
+    <!-- Main frame -->
+    <HBox prefWidth="720" prefHeight="370" styleClass="wood-card">
+
+        <!-- Left panel -->
+        <VBox prefWidth="300" prefHeight="370" spacing="14" styleClass="wood-left">
+            <padding>
+                <Insets top="26" right="22" bottom="26" left="22"/>
+            </padding>
+
+            <Label text="Bienvenue " styleClass="wood-brand"/>
+            <Label text="Un lieu dédié au savoir, "
+                   styleClass="wood-sub"/>
+              <Label text=" à l’étude et à la transmission."
+                   styleClass="wood-sub"/>
+            <VBox spacing="10" styleClass="wood-info-box">
+                <Label text="• Une bibliothèque est un hôpital de l’esprit." styleClass="wood-info-text"/>
+                <Label text="• Les livres sont des amis silencieux et fidèles." styleClass="wood-info-text"/>
+            </VBox>
+
+            <Button text="Créer un compte"
+                    prefWidth="230" prefHeight="40"
+                    styleClass="wood-btn-outline"
+                    onAction="#handleCreate"/>
+
+            <Label text="© Projet JavaFX - Gestion de Bibliothèque"
+                   styleClass="wood-footer"/>
+        </VBox>
+
+        <!-- Right panel (form) -->
+        <VBox prefWidth="420" prefHeight="370" spacing="12" styleClass="wood-right">
+            <padding>
+                <Insets top="28" right="26" bottom="28" left="26"/>
+            </padding>
+
+            <Label text="Connexion" styleClass="wood-title"/>
+
+            <Label text="Nom d'utilisateur" styleClass="wood-label"/>
+            <TextField fx:id="si_username" prefHeight="40"
+                       promptText="Ex:Mohamed"
+                       styleClass="wood-field"/>
+
+            <Label text="Mot de passe" styleClass="wood-label"/>
+            <PasswordField fx:id="si_password" prefHeight="40"
+                           promptText="••••••••"
+                           styleClass="wood-field"/>
+
+            <Button text="Se connecter"
+                    prefWidth="360" prefHeight="42"
+                    styleClass="wood-btn-primary"
+                    onAction="#VerifyLogin"/>
+
+
+        </VBox>
+
+    </HBox>
+
+</StackPane>
+
+

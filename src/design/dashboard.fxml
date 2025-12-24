@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="600" prefWidth="900"
+            xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="application.DashboardController"
+            stylesheets="@/application.css">
+
+    <!-- ================= SIDE MENU ================= -->
+    <VBox prefWidth="220" spacing="12" styleClass="wood-menu"
+          AnchorPane.topAnchor="0.0"
+          AnchorPane.bottomAnchor="0.0"
+          AnchorPane.leftAnchor="0.0">
+
+        <VBox spacing="6" styleClass="wood-menu-header">
+            <Label text="BIBLIO" styleClass="wood-menu-title"/>
+            <Label text="Tableau de bord" styleClass="wood-menu-subtitle"/>
+        </VBox>
+
+        <Separator styleClass="wood-sep"/>
+
+        <Button text="🏠  Accueil" styleClass="wood-menu-btn" onAction="#loadHome"/>
+        <Button text="📚  Livres" styleClass="wood-menu-btn" onAction="#loadBooks"/>
+        <Button text="🗂️  Catégories" styleClass="wood-menu-btn" onAction="#loadCategories"/>
+        <Button text="👤  Utilisateurs" styleClass="wood-menu-btn" onAction="#loadUsers"/>
+        <Button text="📄  Emprunts" styleClass="wood-menu-btn" onAction="#loadBorrowings"/>
+
+        <Region VBox.vgrow="ALWAYS"/>
+
+        <Button text="🔌  Déconnexion" styleClass="wood-menu-btn-danger" onAction="#logout"/>
+        <Label text="© Gestion Bibliothèque" styleClass="wood-menu-footer"/>
+    </VBox>
+
+    <!-- ================= MAIN CONTENT ================= -->
+    <VBox spacing="14" styleClass="wood-main"
+          AnchorPane.topAnchor="0.0"
+          AnchorPane.bottomAnchor="0.0"
+          AnchorPane.leftAnchor="220.0"
+          AnchorPane.rightAnchor="0.0">
+
+        <!-- ===== TOP BAR ===== -->
+        <HBox spacing="12" styleClass="wood-topbar">
+            <VBox spacing="2">
+                <Label text="Bienvenue" styleClass="wood-h1"/>
+                <Label text="Recherchez un livre, un utilisateur ou un emprunt…" styleClass="wood-h2"/>
+            </VBox>
+
+            <Region HBox.hgrow="ALWAYS"/>
+
+            <TextField fx:id="searchField"
+                       promptText="Recherche… (titre, auteur, email, id)"
+                       prefWidth="320"
+                       prefHeight="38"
+                       styleClass="wood-search"/>
+
+            <Button text="🔎"
+                    prefWidth="44"
+                    prefHeight="38"
+                    styleClass="wood-search-btn"
+                    onAction="#onSearch"/>
+        </HBox>
+
+        <!-- ===== STATS CARDS ===== -->
+        <HBox spacing="14">
+            <padding>
+                <Insets top="0" right="14" bottom="0" left="14"/>
+            </padding>
+
+            <VBox spacing="8" prefWidth="210" styleClass="wood-card2">
+                <Label text="Livres" styleClass="wood-card2-title"/>
+                <Label fx:id="booksCountLabel" text="—" styleClass="wood-card2-value"/>
+                <Label text="Total enregistrés" styleClass="wood-card2-sub"/>
+            </VBox>
+
+            <VBox spacing="8" prefWidth="210" styleClass="wood-card2">
+                <Label text="Utilisateurs" styleClass="wood-card2-title"/>
+                <Label fx:id="usersCountLabel" text="—" styleClass="wood-card2-value"/>
+                <Label text="Comptes actifs" styleClass="wood-card2-sub"/>
+            </VBox>
+
+            <VBox spacing="8" prefWidth="210" styleClass="wood-card2">
+                <Label text="Emprunts" styleClass="wood-card2-title"/>
+                <Label fx:id="borrowCountLabel" text="—" styleClass="wood-card2-value"/>
+                <Label text="En cours" styleClass="wood-card2-sub"/>
+            </VBox>
+
+            <VBox spacing="8" prefWidth="210" styleClass="wood-card2">
+                <Label text="Retards" styleClass="wood-card2-title"/>
+                <Label fx:id="lateCountLabel" text="—" styleClass="wood-card2-value late"/>
+                <Label text="À traiter" styleClass="wood-card2-sub"/>
+            </VBox>
+        </HBox>
+
+        <!-- ===== DYNAMIC CONTENT ===== -->
+        <StackPane fx:id="contentPane"
+                   styleClass="wood-content"
+                   VBox.vgrow="ALWAYS">
+            <Label text="Sélectionnez une rubrique à gauche."
+                   styleClass="wood-empty"/>
+        </StackPane>
+
+    </VBox>
+
+</AnchorPane>
+
+

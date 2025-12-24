@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<AnchorPane prefWidth="820" prefHeight="540"
+            xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="application.BookController"
+            stylesheets="@/application.css">
+
+    <!-- TITLE -->
+    <Label text="Books Management"
+           layoutX="20" layoutY="15"
+           styleClass="content-title"/>
+
+    <!-- TABLE -->
+    <TableView fx:id="tableBooks"
+               layoutX="20" layoutY="50"
+               prefWidth="780" prefHeight="280">
+
+        <columns>
+            <TableColumn fx:id="colId" text="ID" prefWidth="55"/>
+            <TableColumn fx:id="colImage" text="Image" prefWidth="90"/>
+            <TableColumn fx:id="colTitle" text="Title" prefWidth="200"/>
+            <TableColumn fx:id="colAuthor" text="Author" prefWidth="150"/>
+            <TableColumn fx:id="colCategory" text="Category" prefWidth="120"/>
+            <TableColumn fx:id="colYear" text="Year" prefWidth="70"/>
+            <TableColumn fx:id="colImagePath" text="image_path" prefWidth="170"/>
+        </columns>
+    </TableView>
+
+    <!-- FORM FIELDS -->
+    <TextField fx:id="txtTitle" layoutX="20" layoutY="350" prefWidth="160" promptText="Title"/>
+    <TextField fx:id="txtAuthor" layoutX="190" layoutY="350" prefWidth="150" promptText="Author"/>
+    <TextField fx:id="txtCategory" layoutX="350" layoutY="350" prefWidth="120" promptText="Category"/>
+    <TextField fx:id="txtYear" layoutX="480" layoutY="350" prefWidth="80" promptText="Year"/>
+    <TextField fx:id="txtImagePath" layoutX="570" layoutY="350" prefWidth="230" promptText="images/books/cahier1.png"/>
+
+    <!-- MESSAGE -->
+    <Label fx:id="messageLabel"
+           layoutX="20" layoutY="380"
+           prefWidth="780"
+           text=""
+           style="-fx-text-fill: #8d0f12; -fx-font-weight: bold;"/>
+
+    <!-- ACTION BUTTONS -->
+    <HBox spacing="15" layoutX="20" layoutY="410">
+        <Button text="➕ Add" onAction="#addBook" styleClass="action-btn"/>
+        <Button text="✏ Edit" onAction="#updateBook" styleClass="action-btn"/>
+        <Button text="🗑 Delete" onAction="#deleteBook" styleClass="action-btn"/>
+    </HBox>
+
+</AnchorPane>
+

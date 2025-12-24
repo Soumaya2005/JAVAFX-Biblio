@@ -1,0 +1,290 @@
+/* ===== THÈME BOIS / BIBLIOTHÈQUE ANCIENNE ===== */
+
+.wood-overlay {
+    -fx-background-color: rgba(30, 18, 10, 0.60); /* chaud, sombre */
+}
+
+/* Card frame */
+.wood-card {
+    -fx-background-radius: 18;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.55), 28, 0.28, 0, 12);
+}
+
+/* Left panel : cuir/bois */
+.wood-left {
+    -fx-background-color: rgba(58, 34, 18, 0.88);
+    -fx-background-radius: 18 0 0 18;
+    -fx-border-color: rgba(212, 175, 55, 0.35); /* doré */
+    -fx-border-width: 1;
+    -fx-border-radius: 18 0 0 18;
+}
+
+.wood-brand {
+    -fx-text-fill: #f6e6b6; /* doré doux */
+    -fx-font-size: 30px;
+    -fx-font-weight: bold;
+  
+}
+
+.wood-sub {
+    -fx-text-fill: rgba(246, 230, 182, 0.85);
+    -fx-font-size: 13px;
+   
+}
+
+.wood-info-box {
+    -fx-background-color: rgba(246, 230, 182, 0.08);
+    -fx-background-radius: 12;
+    -fx-padding: 12;
+    -fx-border-color: rgba(212, 175, 55, 0.25);
+    -fx-border-radius: 12;
+}
+
+.wood-info-text {
+    -fx-text-fill: rgba(246, 230, 182, 0.90);
+    -fx-font-size: 13px;
+}
+
+.wood-footer {
+    -fx-text-fill: rgba(246, 230, 182, 0.60);
+    -fx-font-size: 12px;
+}
+
+/* Right panel : papier ancien */
+.wood-right {
+    -fx-background-color: rgba(252, 246, 232, 0.94); /* papier */
+    -fx-background-radius: 0 18 18 0;
+    -fx-border-color: rgba(120, 72, 33, 0.18);
+    -fx-border-width: 1;
+    -fx-border-radius: 0 18 18 0;
+}
+
+.wood-title {
+    -fx-text-fill: #3a2212;
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+}
+
+.wood-label {
+    -fx-text-fill: rgba(58, 34, 18, 0.85);
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}
+
+.wood-hint {
+    -fx-text-fill: rgba(58, 34, 18, 0.55);
+    -fx-font-size: 12px;
+}
+
+/* Fields */
+.wood-field {
+    -fx-background-color: rgba(255,255,255,0.85);
+    -fx-background-radius: 12;
+    -fx-border-color: rgba(120, 72, 33, 0.20);
+    -fx-border-radius: 12;
+    -fx-padding: 10 12;
+}
+
+.wood-field:focused {
+    -fx-border-color: rgba(212, 175, 55, 0.85); /* doré */
+    -fx-border-width: 2;
+    -fx-background-color: white;
+}
+
+/* Buttons */
+.wood-btn-primary {
+    -fx-background-color: #6b3f1f; /* bois */
+    -fx-text-fill: #f6e6b6;        /* doré doux */
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 12;
+    -fx-cursor: hand;
+    -fx-border-color: rgba(212, 175, 55, 0.35);
+    -fx-border-radius: 12;
+    -fx-border-width: 1;
+}
+
+.wood-btn-primary:hover {
+    -fx-background-color: #7a4a25;
+}
+
+.wood-btn-outline {
+    -fx-background-color: transparent;
+    -fx-text-fill: #f6e6b6;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+    -fx-border-color: rgba(212, 175, 55, 0.65);
+    -fx-border-radius: 12;
+    -fx-border-width: 2;
+}
+
+.wood-btn-outline:hover {
+    -fx-background-color: rgba(246, 230, 182, 0.10);
+}
+.wood-message {
+    -fx-text-fill: #8d0f12;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}
+/* ===== DASHBOARD BOIS ===== */
+
+.wood-main {
+    -fx-background-color: rgba(252, 246, 232, 0.96);
+}
+
+.wood-menu {
+    -fx-background-color: rgba(58, 34, 18, 0.92);
+    -fx-padding: 18 14;
+    -fx-border-color: rgba(212, 175, 55, 0.25);
+    -fx-border-width: 0 1 0 0;
+}
+
+.wood-menu-header {
+    -fx-background-color: rgba(246, 230, 182, 0.08);
+    -fx-background-radius: 12;
+    -fx-padding: 12;
+    -fx-border-color: rgba(212, 175, 55, 0.20);
+    -fx-border-radius: 12;
+}
+
+.wood-menu-title {
+    -fx-text-fill: #f6e6b6;
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+}
+
+.wood-menu-subtitle {
+    -fx-text-fill: rgba(246, 230, 182, 0.75);
+    -fx-font-size: 12px;
+}
+
+.wood-sep {
+    -fx-opacity: 0.25;
+}
+
+.wood-menu-btn {
+    -fx-background-color: transparent;
+    -fx-text-fill: rgba(246, 230, 182, 0.92);
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-alignment: CENTER_LEFT;
+    -fx-padding: 10 12;
+    -fx-background-radius: 12;
+    -fx-cursor: hand;
+}
+
+.wood-menu-btn:hover {
+    -fx-background-color: rgba(246, 230, 182, 0.10);
+}
+
+.wood-menu-btn-danger {
+    -fx-background-color: rgba(141, 15, 18, 0.18);
+    -fx-text-fill: rgba(246, 230, 182, 0.95);
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-alignment: CENTER_LEFT;
+    -fx-padding: 10 12;
+    -fx-background-radius: 12;
+    -fx-cursor: hand;
+    -fx-border-color: rgba(212, 175, 55, 0.20);
+    -fx-border-radius: 12;
+    -fx-border-width: 1;
+}
+
+.wood-menu-btn-danger:hover {
+    -fx-background-color: rgba(141, 15, 18, 0.28);
+}
+
+.wood-menu-footer {
+    -fx-text-fill: rgba(246, 230, 182, 0.55);
+    -fx-font-size: 11px;
+    -fx-padding: 10 0 0 2;
+}
+
+/* topbar */
+.wood-topbar {
+    -fx-padding: 18 18 0 18;
+}
+
+.wood-h1 {
+    -fx-text-fill: #3a2212;
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+}
+
+.wood-h2 {
+    -fx-text-fill: rgba(58, 34, 18, 0.60);
+    -fx-font-size: 12px;
+}
+
+.wood-search {
+    -fx-background-color: rgba(255,255,255,0.90);
+    -fx-background-radius: 12;
+    -fx-border-color: rgba(120, 72, 33, 0.20);
+    -fx-border-radius: 12;
+    -fx-padding: 8 12;
+}
+
+.wood-search:focused {
+    -fx-border-color: rgba(212, 175, 55, 0.85);
+    -fx-border-width: 2;
+    -fx-background-color: white;
+}
+
+.wood-search-btn {
+    -fx-background-color: #6b3f1f;
+    -fx-text-fill: #f6e6b6;
+    -fx-font-weight: bold;
+    -fx-background-radius: 12;
+    -fx-cursor: hand;
+    -fx-border-color: rgba(212, 175, 55, 0.35);
+    -fx-border-radius: 12;
+    -fx-border-width: 1;
+}
+
+.wood-search-btn:hover {
+    -fx-background-color: #7a4a25;
+}
+
+/* Cards */
+.wood-card2 {
+    -fx-background-color: rgba(255,255,255,0.92);
+    -fx-background-radius: 14;
+    -fx-padding: 14;
+    -fx-border-color: rgba(120, 72, 33, 0.18);
+    -fx-border-radius: 14;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.10), 14, 0.20, 0, 5);
+}
+
+.wood-card2-title {
+    -fx-text-fill: rgba(58, 34, 18, 0.75);
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+
+.wood-card2-value {
+    -fx-text-fill: #3a2212;
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+}
+
+.wood-card2-value.late {
+    -fx-text-fill: #8d0f12;
+}
+
+.wood-card2-sub {
+    -fx-text-fill: rgba(58, 34, 18, 0.55);
+    -fx-font-size: 12px;
+}
+
+/* content */
+.wood-content {
+    -fx-padding: 14 18 18 18;
+}
+
+.wood-empty {
+    -fx-text-fill: rgba(58, 34, 18, 0.45);
+    -fx-font-size: 13px;
+}
+

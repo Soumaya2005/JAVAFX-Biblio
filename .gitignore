@@ -1,0 +1,14 @@
+# Eclipse and Java
+.classpath
+.project
+.settings/
+bin/
+*.class
+build/
+target/
+.idea/
+*.iml
+*.log
+*.db
+*.sqlite
+.DS_Store
